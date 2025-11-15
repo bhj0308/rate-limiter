@@ -1,0 +1,18 @@
+Creating rate limiter for *
+* rate: 10 bucket: 10
+(Creating rate limiter for /api/v1/users
+ /api/v1/users rate: 1 bucket: 3
+'Creating rate limiter for /api/v2/logs
+/api/v2/logs rate: 2 bucket: 6
+Creating rate limiter for *
+* rate: 10 bucket: 10
+(Creating rate limiter for /api/v1/users
+ /api/v1/users rate: 1 bucket: 3
+'Creating rate limiter for /api/v2/logs
+/api/v2/logs rate: 2 bucket: 6
+Creating rate limiter for *
+* rate: 10 bucket: 10
+(Creating rate limiter for /api/v1/users
+ /api/v1/users rate: 1 bucket: 3
+'Creating rate limiter for /api/v2/logs
+/api/v2/logs rate: 2 bucket: 6

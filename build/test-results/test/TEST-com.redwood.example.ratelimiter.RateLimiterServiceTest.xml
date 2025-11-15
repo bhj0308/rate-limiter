@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.redwood.example.ratelimiter.RateLimiterServiceTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2025-11-15T21:36:48.524Z" hostname="Jays-MacBook-Pro.local" time="0.155">
+  <properties/>
+  <testcase name="testAllowV1Request()" classname="com.redwood.example.ratelimiter.RateLimiterServiceTest" time="0.15"/>
+  <testcase name="testGlobalBucket()" classname="com.redwood.example.ratelimiter.RateLimiterServiceTest" time="0.002"/>
+  <testcase name="testAllowV2Request()" classname="com.redwood.example.ratelimiter.RateLimiterServiceTest" time="0.002"/>
+  <system-out><![CDATA[Creating rate limiter for *
+* rate: 10 bucket: 10
+Creating rate limiter for /api/v1/users
+/api/v1/users rate: 1 bucket: 3
+Creating rate limiter for /api/v2/logs
+/api/v2/logs rate: 2 bucket: 6
+Creating rate limiter for *
+* rate: 10 bucket: 10
+Creating rate limiter for /api/v1/users
+/api/v1/users rate: 1 bucket: 3
+Creating rate limiter for /api/v2/logs
+/api/v2/logs rate: 2 bucket: 6
+Creating rate limiter for *
+* rate: 10 bucket: 10
+Creating rate limiter for /api/v1/users
+/api/v1/users rate: 1 bucket: 3
+Creating rate limiter for /api/v2/logs
+/api/v2/logs rate: 2 bucket: 6
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
